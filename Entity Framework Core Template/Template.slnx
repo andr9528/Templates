@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Template.Abstraction/Template.Abstraction.csproj" Id="085c645d-b512-4bb4-be05-77acb08fb37d" />
+  <Project Path="Template.Model/Template.Model.csproj" Id="4c73ce6c-2650-4175-a075-1ceeaed7e81a" />
+  <Project Path="Template.Persistence/Template.Persistence.csproj" />
+  <Project Path="Template.Startup/Template.Startup.csproj" Id="8bcc227f-2061-4858-8239-262c9efdac81" />
+</Solution>
