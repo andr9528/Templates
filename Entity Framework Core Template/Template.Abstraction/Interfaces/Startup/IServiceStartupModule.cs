@@ -1,4 +1,6 @@
-﻿namespace Template.Abstraction.Interfaces.Startup
+﻿using Microsoft.Extensions.DependencyInjection;
+
+namespace Template.Abstraction.Interfaces.Startup
 {
     public interface IServiceStartupModule
     {
