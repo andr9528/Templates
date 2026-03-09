@@ -1,0 +1,15 @@
+global using System.Collections.Immutable;
+global using CommunityToolkit.Mvvm.ComponentModel;
+global using CommunityToolkit.Mvvm.Input;
+global using Inventory.Frontend.DataContracts;
+global using Inventory.Frontend.DataContracts.Serialization;
+global using Inventory.Frontend.Models;
+global using Inventory.Frontend.Services.Caching;
+global using Inventory.Frontend.Services.Endpoints;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Hosting;
+global using Microsoft.Extensions.Localization;
+global using Microsoft.Extensions.Logging;
+global using Microsoft.Extensions.Options;
+global using ApplicationExecutionState = Windows.ApplicationModel.Activation.ApplicationExecutionState;
+global using Color = Windows.UI.Color;
